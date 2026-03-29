@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CARDIOTWINX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="left-panel">
+        <h2>Patient Symptoms</h2>
+
+        <input id="age" type="number" placeholder="Age">
+        <input id="chol" type="number" placeholder="Cholesterol">
+        <input id="bp" type="number" placeholder="Blood Pressure">
+
+        <button onclick="predict()">Predict</button>
+
+        <h3 id="result"></h3>
+    </div>
+
+    <div class="right-panel">
+        <canvas id="heartCanvas"></canvas>
+    </div>
+</div>
+
+<!-- Use stable older version -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128/examples/js/loaders/OBJLoader.js"></script>
+<script src="./script.js"></script>
+
+</body>
+</html>
